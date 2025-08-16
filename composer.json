@@ -1,0 +1,25 @@
+{
+    "name": "dell/emop",
+    "description": "A brief description of your project.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "you@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+          "dompdf/dompdf": "^3.1",
+        "phpmailer/phpmailer": "^6.10"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true,
+            "dompdf/dompdf": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
